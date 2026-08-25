@@ -1,0 +1,10 @@
+{
+  "name": "Remix CampusLocker - Campus Marketplace",
+  "description": "Exclusive student peer-to-peer campus marketplace for textbooks, electronics, event teammate finder, and tickets.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
